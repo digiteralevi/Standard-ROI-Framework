@@ -1,0 +1,9 @@
+{
+  // The ROI Framework & Workbook (Standard, ₱499) on Cloudflare Workers: static files only, Free plan.
+  "name": "standard-roi-framework",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "none"
+  }
+}

@@ -1,0 +1,6 @@
+# Paid workbook: search engines must not list it, and other websites cannot show it inside their own page.
+/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Cache-Control: no-cache
